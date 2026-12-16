@@ -14,7 +14,7 @@ const targetsPosition = [
 
 dotenv.config();
 const pgPool = new pg.Pool({
-    connectionString: 'postgresql://inventory_owner:8j2GeSQrngOR@ep-square-cake-a2i6v0fm.eu-central-1.aws.neon.tech/waldo?sslmode=require'
+    connectionString: process.env.DATABASE_URL
 });
 
 const app = express();
